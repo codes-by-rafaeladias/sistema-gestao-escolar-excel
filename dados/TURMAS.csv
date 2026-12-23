@@ -1,0 +1,7 @@
+﻿ID_Turma;Nome_Turma;Serie;Turno;Professor;Capacidade;Mensalidade;Ocupação
+T01;Turma A;6º Ano;Matutino;Professor 001;30;650;28
+T02;Turma B;6º Ano;Vespertino;Professor 002;30;650;28
+T03;Turma C;7º Ano;Matutino;Professor 003;30;680;24
+T04;Turma D;8º Ano;Vespertino;Professor 004;25;700;23
+T05;Turma E;9º Ano;Matutino;Professor 005;25;720;24
+T06;Turma F;7º Ano;Vespertino;Professor 006;25;680;23

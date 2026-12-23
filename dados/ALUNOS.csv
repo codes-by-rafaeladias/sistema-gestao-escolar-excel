@@ -1,0 +1,151 @@
+﻿ID_Aluno;Nome;Data_Nascimento;Sexo;Cidade;Data_Matricula;ID_Turma;Status
+A001;Aluno 001;15/03/2012;F;Vitória da Conquista;10/01/2026;T01;Ativo
+A002;Aluno 002;22/07/2011;M;Vitória da Conquista;11/01/2026;T01;Ativo
+A003;Aluno 003;08/11/2012;F;Barra do Choça;12/01/2026;T01;Ativo
+A004;Aluno 004;19/02/2013;M;Vitória da Conquista;15/01/2026;T02;Ativo
+A005;Aluno 005;30/05/2013;F;Planalto;15/01/2026;T02;Ativo
+A006;Aluno 006;17/09/2012;M;Vitória da Conquista;16/01/2026;T02;Ativo
+A007;Aluno 007;04/04/2010;F;Vitória da Conquista;17/01/2026;T03;Ativo
+A008;Aluno 008;12/12/2010;M;Barra do Choça;18/01/2026;T03;Ativo
+A009;Aluno 009;25/06/2010;F;Vitória da Conquista;19/01/2026;T03;Ativo
+A010;Aluno 010;03/08/2009;M;Planalto;20/01/2026;T04;Ativo
+A011;Aluno 011;14/01/2009;F;Vitória da Conquista;21/01/2026;T04;Ativo
+A012;Aluno 012;29/10/2009;M;Vitória da Conquista;22/01/2026;T04;Ativo
+A013;Aluno 013;07/03/2011;F;Barra do Choça;23/01/2026;T05;Ativo
+A014;Aluno 014;16/07/2011;M;Vitória da Conquista;24/01/2026;T05;Ativo
+A015;Aluno 015;21/12/2011;F;Planalto;25/01/2026;T05;Ativo
+A016;Aluno 016;09/05/2012;M;Vitória da Conquista;26/01/2026;T06;Ativo
+A017;Aluno 017;18/08/2012;F;Vitória da Conquista;27/01/2026;T06;Ativo
+A018;Aluno 018;11/11/2012;M;Barra do Choça;28/01/2026;T06;Inativo
+A019;Aluno 019;05/11/2011;M;Vitória da Conquista;21/12/2026;T05;Ativo
+A020;Aluno 020;12/02/2012;F;Vitória da Conquista;02/02/2026;T01;Ativo
+A021;Aluno 021;25/06/2012;M;Barra do Choça;03/02/2026;T01;Ativo
+A022;Aluno 022;18/09/2012;F;Planalto;04/02/2026;T01;Ativo
+A023;Aluno 023;07/01/2012;M;Vitória da Conquista;05/02/2026;T01;Ativo
+A024;Aluno 024;14/04/2012;F;Barra do Choça;06/02/2026;T01;Ativo
+A025;Aluno 025;23/08/2012;M;Vitória da Conquista;09/02/2026;T02;Ativo
+A026;Aluno 026;11/12/2012;F;Planalto;10/02/2026;T02;Ativo
+A027;Aluno 027;05/03/2013;M;Vitória da Conquista;11/02/2026;T02;Ativo
+A028;Aluno 028;19/07/2013;F;Barra do Choça;12/02/2026;T02;Ativo
+A029;Aluno 029;28/10/2013;M;Vitória da Conquista;13/02/2026;T02;Ativo
+A030;Aluno 030;16/05/2013;F;Planalto;16/02/2026;T03;Ativo
+A031;Aluno 031;09/09/2013;M;Vitória da Conquista;17/02/2026;T03;Ativo
+A032;Aluno 032;22/01/2013;F;Barra do Choça;18/02/2026;T03;Ativo
+A033;Aluno 033;13/06/2013;M;Vitória da Conquista;19/02/2026;T03;Ativo
+A034;Aluno 034;30/11/2013;F;Planalto;20/02/2026;T03;Ativo
+A035;Aluno 035;08/02/2010;M;Vitória da Conquista;23/02/2026;T04;Ativo
+A036;Aluno 036;17/05/2010;F;Barra do Choça;24/02/2026;T04;Ativo
+A037;Aluno 037;26/08/2010;M;Vitória da Conquista;25/02/2026;T04;Ativo
+A038;Aluno 038;04/12/2010;F;Planalto;26/02/2026;T04;Ativo
+A039;Aluno 039;15/03/2010;M;Vitória da Conquista;27/02/2026;T04;Ativo
+A040;Aluno 040;21/07/2010;F;Barra do Choça;02/03/2026;T05;Ativo
+A041;Aluno 041;10/10/2010;M;Vitória da Conquista;03/03/2026;T05;Ativo
+A042;Aluno 042;02/01/2011;F;Planalto;04/03/2026;T05;Ativo
+A043;Aluno 043;19/04/2011;M;Vitória da Conquista;05/03/2026;T05;Ativo
+A044;Aluno 044;27/09/2011;F;Barra do Choça;06/03/2026;T05;Ativo
+A045;Aluno 045;06/02/2011;M;Vitória da Conquista;09/03/2026;T06;Ativo
+A046;Aluno 046;14/06/2011;F;Planalto;10/03/2026;T06;Ativo
+A047;Aluno 047;23/10/2011;M;Vitória da Conquista;11/03/2026;T06;Ativo
+A048;Aluno 048;31/03/2011;F;Barra do Choça;12/03/2026;T06;Ativo
+A049;Aluno 049;12/08/2011;M;Vitória da Conquista;13/03/2026;T06;Ativo
+A050;Aluno 050;20/02/2012;F;Planalto;16/03/2026;T01;Ativo
+A051;Aluno 051;09/05/2012;M;Vitória da Conquista;17/03/2026;T01;Ativo
+A052;Aluno 052;18/09/2012;F;Barra do Choça;18/03/2026;T01;Ativo
+A053;Aluno 053;03/12/2012;M;Vitória da Conquista;19/03/2026;T01;Ativo
+A054;Aluno 054;25/04/2012;F;Planalto;20/03/2026;T01;Ativo
+A055;Aluno 055;07/07/2012;M;Vitória da Conquista;23/03/2026;T02;Ativo
+A056;Aluno 056;16/11/2012;F;Barra do Choça;24/03/2026;T02;Ativo
+A057;Aluno 057;28/02/2013;M;Vitória da Conquista;25/03/2026;T02;Ativo
+A058;Aluno 058;13/06/2013;F;Planalto;26/03/2026;T02;Ativo
+A059;Aluno 059;22/10/2013;M;Vitória da Conquista;27/03/2026;T02;Ativo
+A060;Aluno 060;05/01/2013;F;Barra do Choça;30/03/2026;T03;Ativo
+A061;Aluno 061;17/04/2013;M;Vitória da Conquista;31/03/2026;T03;Ativo
+A062;Aluno 062;29/08/2013;F;Planalto;01/04/2026;T03;Ativo
+A063;Aluno 063;08/12/2013;M;Vitória da Conquista;02/04/2026;T03;Ativo
+A064;Aluno 064;14/03/2010;F;Barra do Choça;03/04/2026;T03;Ativo
+A065;Aluno 065;26/06/2010;M;Vitória da Conquista;06/04/2026;T04;Ativo
+A066;Aluno 066;11/10/2010;F;Planalto;07/04/2026;T04;Ativo
+A067;Aluno 067;20/01/2010;M;Vitória da Conquista;08/04/2026;T04;Ativo
+A068;Aluno 068;09/05/2010;F;Barra do Choça;09/04/2026;T04;Ativo
+A069;Aluno 069;18/09/2010;M;Vitória da Conquista;10/04/2026;T04;Ativo
+A070;Aluno 070;02/02/2011;F;Planalto;13/04/2026;T05;Ativo
+A071;Aluno 071;15/06/2011;M;Vitória da Conquista;14/04/2026;T05;Ativo
+A072;Aluno 072;27/10/2011;F;Barra do Choça;15/04/2026;T05;Ativo
+A073;Aluno 073;06/03/2011;M;Vitória da Conquista;16/04/2026;T05;Ativo
+A074;Aluno 074;19/07/2011;F;Planalto;17/04/2026;T05;Ativo
+A075;Aluno 075;24/11/2011;M;Vitória da Conquista;20/04/2026;T06;Ativo
+A076;Aluno 076;10/04/2012;F;Barra do Choça;21/04/2026;T06;Ativo
+A077;Aluno 077;22/08/2012;M;Vitória da Conquista;22/04/2026;T06;Ativo
+A078;Aluno 078;05/12/2012;F;Planalto;23/04/2026;T06;Ativo
+A079;Aluno 079;16/02/2012;M;Vitória da Conquista;24/04/2026;T06;Ativo
+A080;Aluno 080;28/05/2012;F;Barra do Choça;27/04/2026;T01;Ativo
+A081;Aluno 081;07/09/2012;M;Vitória da Conquista;28/04/2026;T01;Ativo
+A082;Aluno 082;13/01/2012;F;Planalto;29/04/2026;T01;Ativo
+A083;Aluno 083;21/04/2012;M;Vitória da Conquista;30/04/2026;T01;Ativo
+A084;Aluno 084;30/08/2012;F;Barra do Choça;04/05/2026;T01;Ativo
+A085;Aluno 085;12/12/2012;M;Vitória da Conquista;05/05/2026;T02;Ativo
+A086;Aluno 086;04/03/2013;F;Planalto;06/05/2026;T02;Ativo
+A087;Aluno 087;18/07/2013;M;Vitória da Conquista;07/05/2026;T02;Ativo
+A088;Aluno 088;25/10/2013;F;Barra do Choça;08/05/2026;T02;Ativo
+A089;Aluno 089;09/02/2013;M;Vitória da Conquista;11/05/2026;T02;Ativo
+A090;Aluno 090;17/06/2013;F;Planalto;12/05/2026;T03;Ativo
+A091;Aluno 091;23/09/2013;M;Vitória da Conquista;13/05/2026;T03;Ativo
+A092;Aluno 092;06/01/2013;F;Barra do Choça;14/05/2026;T03;Ativo
+A093;Aluno 093;14/05/2013;M;Vitória da Conquista;15/05/2026;T03;Ativo
+A094;Aluno 094;28/08/2013;F;Planalto;18/05/2026;T03;Ativo
+A095;Aluno 095;03/12/2013;M;Vitória da Conquista;19/05/2026;T04;Ativo
+A096;Aluno 096;11/03/2010;F;Barra do Choça;20/05/2026;T04;Ativo
+A097;Aluno 097;20/07/2010;M;Vitória da Conquista;21/05/2026;T04;Ativo
+A098;Aluno 098;29/11/2010;F;Planalto;22/05/2026;T04;Ativo
+A099;Aluno 099;08/02/2010;M;Vitória da Conquista;25/05/2026;T04;Ativo
+A100;Aluno 100;16/06/2010;F;Barra do Choça;26/05/2026;T05;Ativo
+A101;Aluno 101;24/10/2010;M;Vitória da Conquista;27/05/2026;T05;Ativo
+A102;Aluno 102;05/01/2011;F;Planalto;28/05/2026;T05;Ativo
+A103;Aluno 103;19/04/2011;M;Vitória da Conquista;29/05/2026;T05;Ativo
+A104;Aluno 104;27/08/2011;F;Barra do Choça;01/06/2026;T05;Ativo
+A105;Aluno 105;09/12/2011;M;Vitória da Conquista;02/06/2026;T06;Ativo
+A106;Aluno 106;14/03/2011;F;Planalto;03/06/2026;T06;Ativo
+A107;Aluno 107;22/07/2011;M;Vitória da Conquista;04/06/2026;T06;Ativo
+A108;Aluno 108;30/10/2011;F;Barra do Choça;05/06/2026;T06;Ativo
+A109;Aluno 109;07/02/2011;M;Vitória da Conquista;08/06/2026;T06;Ativo
+A110;Aluno 110;15/05/2012;F;Planalto;09/06/2026;T01;Ativo
+A111;Aluno 111;23/09/2012;M;Vitória da Conquista;10/06/2026;T01;Ativo
+A112;Aluno 112;04/01/2012;F;Barra do Choça;11/06/2026;T01;Ativo
+A113;Aluno 113;12/04/2012;M;Vitória da Conquista;12/06/2026;T01;Ativo
+A114;Aluno 114;20/08/2012;F;Planalto;15/06/2026;T01;Ativo
+A115;Aluno 115;28/11/2012;M;Vitória da Conquista;16/06/2026;T02;Ativo
+A116;Aluno 116;06/03/2013;F;Barra do Choça;17/06/2026;T02;Ativo
+A117;Aluno 117;14/07/2013;M;Vitória da Conquista;18/06/2026;T02;Ativo
+A118;Aluno 118;22/10/2013;F;Planalto;19/06/2026;T02;Ativo
+A119;Aluno 119;02/02/2013;M;Vitória da Conquista;22/06/2026;T02;Ativo
+A120;Aluno 120;10/06/2013;F;Barra do Choça;23/06/2026;T03;Ativo
+A121;Aluno 121;18/09/2013;M;Vitória da Conquista;24/06/2026;T03;Ativo
+A122;Aluno 122;26/12/2013;F;Planalto;25/06/2026;T03;Ativo
+A123;Aluno 123;07/03/2013;M;Vitória da Conquista;26/06/2026;T03;Ativo
+A124;Aluno 124;15/07/2013;F;Barra do Choça;29/06/2026;T03;Ativo
+A125;Aluno 125;23/10/2013;M;Vitória da Conquista;30/06/2026;T04;Ativo
+A126;Aluno 126;31/01/2010;F;Planalto;01/07/2026;T04;Ativo
+A127;Aluno 127;08/05/2010;M;Vitória da Conquista;02/07/2026;T04;Ativo
+A128;Aluno 128;16/09/2010;F;Barra do Choça;03/07/2026;T04;Ativo
+A129;Aluno 129;24/12/2010;M;Vitória da Conquista;06/07/2026;T04;Ativo
+A130;Aluno 130;05/04/2011;F;Planalto;07/07/2026;T05;Ativo
+A131;Aluno 131;13/08/2011;M;Vitória da Conquista;08/07/2026;T05;Ativo
+A132;Aluno 132;21/11/2011;F;Barra do Choça;09/07/2026;T05;Ativo
+A133;Aluno 133;02/03/2011;M;Vitória da Conquista;10/07/2026;T05;Ativo
+A134;Aluno 134;10/07/2011;F;Planalto;13/07/2026;T05;Ativo
+A135;Aluno 135;18/10/2011;M;Vitória da Conquista;14/07/2026;T06;Ativo
+A136;Aluno 136;26/01/2012;F;Barra do Choça;15/07/2026;T06;Ativo
+A137;Aluno 137;03/05/2012;M;Vitória da Conquista;16/07/2026;T06;Ativo
+A138;Aluno 138;11/09/2012;F;Planalto;17/07/2026;T06;Ativo
+A139;Aluno 139;19/12/2012;M;Vitória da Conquista;20/07/2026;T06;Ativo
+A140;Aluno 140;27/03/2012;F;Barra do Choça;21/07/2026;T01;Ativo
+A141;Aluno 141;04/07/2012;M;Vitória da Conquista;22/07/2026;T01;Ativo
+A142;Aluno 142;12/11/2012;F;Planalto;23/07/2026;T01;Ativo
+A143;Aluno 143;20/02/2012;M;Vitória da Conquista;24/07/2026;T01;Ativo
+A144;Aluno 144;28/06/2012;F;Barra do Choça;27/07/2026;T01;Ativo
+A145;Aluno 145;06/10/2012;M;Vitória da Conquista;28/07/2026;T02;Ativo
+A146;Aluno 146;14/01/2013;F;Planalto;29/07/2026;T02;Ativo
+A147;Aluno 147;22/05/2013;M;Vitória da Conquista;30/07/2026;T02;Inativo
+A148;Aluno 148;30/09/2013;F;Barra do Choça;31/07/2026;T02;Ativo
+A149;Aluno 149;08/12/2013;M;Vitória da Conquista;03/08/2026;T02;Inativo
+A150;Aluno 150;16/04/2013;F;Planalto;04/08/2026;T03;Ativo
