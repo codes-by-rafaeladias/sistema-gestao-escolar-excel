@@ -6,9 +6,9 @@ Dim Ws As Worksheet
 Set Ws = ThisWorkbook.Worksheets("MENSALIDADES")
 
 ' Limpar campos de preenchimento
-Ws.Range("J4:K4").ClearContents
-Ws.Range("J5:K5").ClearContents
-Ws.Range("J6:K6").ClearContents
+Ws.Range("H13:I13").ClearContents
+Ws.Range("H14:J14").ClearContents
+Ws.Range("H15:J15").ClearContents
 
 
 End Sub
