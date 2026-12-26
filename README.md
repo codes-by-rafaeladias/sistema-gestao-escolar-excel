@@ -8,7 +8,6 @@
 - [Demonstração do Sistema](#demonstração-do-sistema)
 - [Estrutura de Arquivos](#estrutura-de-arquivos)
 - [Estrutura da Pasta de Trabalho](#estrutura-da-pasta-de-trabalho)
-- [Fonte dos Dados Externos](#fonte-dos-dados-externos)
 - [Uso de Inteligência Artificial](#uso-de-inteligência-artificial)
 
 ## Sobre o Repositório
@@ -25,7 +24,5 @@
 ## Estrutura de Arquivos
 
 ## Estrutura da Pasta de Trabalho
-
-## Fonte dos Dados Externos
 
 ## Uso de Inteligência Artificial

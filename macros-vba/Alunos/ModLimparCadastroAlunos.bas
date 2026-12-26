@@ -6,12 +6,11 @@ Dim Ws As Worksheet
 Set Ws = ThisWorkbook.Worksheets("ALUNOS")
 
 ' Limpar campos de preenchimento
-Ws.Range("Q3:R3").ClearContents
-Ws.Range("Q4:R4").ClearContents
-Ws.Range("Q5:R5").ClearContents
-Ws.Range("Q6:R6").ClearContents
-Ws.Range("Q7:R7").ClearContents
-Ws.Range("Q9:R9").ClearContents
-Ws.Range("Q10:R10").ClearContents
+Ws.Range("I13:J13").ClearContents
+Ws.Range("I14:J14").ClearContents
+Ws.Range("I15:J15").ClearContents
+Ws.Range("I16:J16").ClearContents
+Ws.Range("I18:J18").ClearContents
+Ws.Range("I19:J19").ClearContents
 
 End Sub

@@ -2,16 +2,18 @@ Attribute VB_Name = "ModConsultarAluno"
 Sub ConsultarAluno()
 
 Dim WsAlunos As Worksheet
+Dim WsDadosAlunos As Worksheet
 Dim tabela As ListObject
 Dim celula As Range
 
 
 Set WsAlunos = ThisWorkbook.Worksheets("ALUNOS")
-Set tabela = WsAlunos.ListObjects("ALUNOS")
+Set WsDadosAlunos = ThisWorkbook.Worksheets("DADOS_ALUNOS")
+Set tabela = WsDadosAlunos.ListObjects("ALUNOS")
 
 'Capturar nome ou ID
-idAluno = WsAlunos.Range("L3").Value
-nome = WsAlunos.Range("l4").Value
+idAluno = WsAlunos.Range("F12").Value
+nome = WsAlunos.Range("F13").Value
 If idAluno = "" _
 And nome = "" Then
 
@@ -22,17 +24,17 @@ End If
 
 If idAluno <> "" Then
 For Each celula In _
-WsAlunos.Range("A1:A100")
+WsDadosAlunos.Range("A1:A300")
         
         If celula.Value = idAluno Then
         
         linha = celula.Row
-        nome = WsAlunos.Cells(linha, 2).Value
-        data_nascimento = WsAlunos.Cells(linha, 3).Value
-        sexo = WsAlunos.Cells(linha, 4).Value
-        cidade = WsAlunos.Cells(linha, 5).Value
-        idTurma = WsAlunos.Cells(linha, 7).Value
-        Status = WsAlunos.Cells(linha, 8).Value
+        nome = WsDadosAlunos.Cells(linha, 2).Value
+        data_nascimento = WsDadosAlunos.Cells(linha, 3).Value
+        sexo = WsDadosAlunos.Cells(linha, 4).Value
+        cidade = WsDadosAlunos.Cells(linha, 5).Value
+        idTurma = WsDadosAlunos.Cells(linha, 7).Value
+        Status = WsDadosAlunos.Cells(linha, 8).Value
         
         End If
         
@@ -40,17 +42,17 @@ WsAlunos.Range("A1:A100")
     
 Else
 For Each celula In _
-WsAlunos.Range("B1:B100")
+WsDadosAlunos.Range("B1:B300")
         
         If celula.Value = nome Then
         
         linha = celula.Row
-        idAluno = WsAlunos.Cells(linha, 1).Value
-        data_nascimento = WsAlunos.Cells(linha, 3).Value
-        sexo = WsAlunos.Cells(linha, 4).Value
-        cidade = WsAlunos.Cells(linha, 5).Value
-        idTurma = WsAlunos.Cells(linha, 7).Value
-        Status = WsAlunos.Cells(linha, 8).Value
+        idAluno = WsDadosAlunos.Cells(linha, 1).Value
+        data_nascimento = WsDadosAlunos.Cells(linha, 3).Value
+        sexo = WsDadosAlunos.Cells(linha, 4).Value
+        cidade = WsDadosAlunos.Cells(linha, 5).Value
+        idTurma = WsDadosAlunos.Cells(linha, 7).Value
+        Status = WsDadosAlunos.Cells(linha, 8).Value
         
         End If
         

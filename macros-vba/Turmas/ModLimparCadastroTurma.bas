@@ -1,17 +1,16 @@
 Attribute VB_Name = "ModLimparCadastroTurma"
-Sub LimparFormulario()
+Sub LimparCadastroTurmas()
 
 Dim Ws As Worksheet
 
 Set Ws = ThisWorkbook.Worksheets("TURMAS")
 
 ' Limpar campos de preenchimento
-Ws.Range("O3:P3").ClearContents
-Ws.Range("O4:P4").ClearContents
-Ws.Range("O5:P5").ClearContents
-Ws.Range("O6:P6").ClearContents
-Ws.Range("O7:P7").ClearContents
-Ws.Range("O8:P8").ClearContents
-Ws.Range("O9:P9").ClearContents
+Ws.Range("I13:J13").ClearContents
+Ws.Range("I14:J14").ClearContents
+Ws.Range("I15:J15").ClearContents
+Ws.Range("I16:J16").ClearContents
+Ws.Range("I17:J17").ClearContents
+Ws.Range("I18:J18").ClearContents
 
 End Sub

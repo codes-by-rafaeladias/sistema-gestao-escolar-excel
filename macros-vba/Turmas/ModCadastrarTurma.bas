@@ -2,16 +2,18 @@ Attribute VB_Name = "ModCadastrarTurma"
 Sub CadastrarTurma()
 
 Dim Ws As Worksheet
+Dim WsTurmas As Worksheet
 Dim tabela As ListObject
 Dim novaLinha As ListRow
 Dim idTurma As String
 Dim encontrado As Range
 
 Set Ws = ThisWorkbook.Worksheets("TURMAS")
-Set tabela = Ws.ListObjects("TURMAS")
+Set WsTurmas = ThisWorkbook.Worksheets("DADOS_TURMAS")
+Set tabela = WsTurmas.ListObjects("TURMAS")
 
 ' Capturar o ID informado
-idTurma = Trim(CStr(Ws.Range("O3").Value))
+idTurma = Trim(CStr(Ws.Range("I12").Value))
 
 ' Validar o ID
     If idTurma = "" Then
@@ -32,12 +34,12 @@ idTurma = Trim(CStr(Ws.Range("O3").Value))
     End If
 
  ' Validar campos obrigatórios
-    If Ws.Range("O4").Value = "" _
-        Or Ws.Range("O5").Value = "" _
-        Or Ws.Range("O6").Value = "" _
-        Or Ws.Range("O7").Value = "" _
-        Or Ws.Range("O8").Value = "" _
-        Or Ws.Range("O9").Value = "" Then
+    If Ws.Range("I13").Value = "" _
+        Or Ws.Range("I14").Value = "" _
+        Or Ws.Range("I15").Value = "" _
+        Or Ws.Range("I16").Value = "" _
+        Or Ws.Range("I17").Value = "" _
+        Or Ws.Range("I18").Value = "" Then
 
         MsgBox "Preencha todos os campos obrigatórios.", vbExclamation
         Exit Sub
@@ -50,12 +52,12 @@ idTurma = Trim(CStr(Ws.Range("O3").Value))
     With novaLinha.Range
 
         .Cells(1, 1).Value = idTurma
-        .Cells(1, 2).Value = Ws.Range("O4").Value
-        .Cells(1, 3).Value = Ws.Range("O5").Value
-        .Cells(1, 4).Value = Ws.Range("O6").Value
-        .Cells(1, 5).Value = Ws.Range("O7").Value
-        .Cells(1, 6).Value = Ws.Range("O8").Value
-        .Cells(1, 7).Value = Ws.Range("O9").Value
+        .Cells(1, 2).Value = Ws.Range("I13").Value
+        .Cells(1, 3).Value = Ws.Range("I14").Value
+        .Cells(1, 4).Value = Ws.Range("I15").Value
+        .Cells(1, 5).Value = Ws.Range("I16").Value
+        .Cells(1, 6).Value = Ws.Range("I17").Value
+        .Cells(1, 7).Value = Ws.Range("I18").Value
 
     End With
 
