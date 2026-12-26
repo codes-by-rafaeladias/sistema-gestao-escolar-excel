@@ -3,18 +3,20 @@ Sub RegistrarFrequencia()
 
 Dim WsAlunos As Worksheet
 Dim WsFrequencia As Worksheet
+Dim WsDadosFrequencia As Worksheet
 Dim tabela As ListObject
 Dim tabelaAlunos As ListObject
 Dim novaLinha As ListRow
 Dim idFrequencia As String
 
-Set WsAlunos = ThisWorkbook.Worksheets("ALUNOS")
+Set WsAlunos = ThisWorkbook.Worksheets("DADOS_ALUNOS")
+Set WsDadosFrequencia = ThisWorkbook.Worksheets("DADOS_FREQUENCIA")
 Set WsFrequencia = ThisWorkbook.Worksheets("FREQUENCIA")
-Set tabela = WsFrequencia.ListObjects("FREQUENCIA")
+Set tabela = WsDadosFrequencia.ListObjects("FREQUENCIA")
 Set tabelaAlunos = WsAlunos.ListObjects("ALUNOS")
 
 ' Capturar o ID informado
-idFrequencia = Trim(CStr(WsFrequencia.Range("H3").Value))
+idFrequencia = Trim(CStr(WsFrequencia.Range("H12").Value))
 
 ' Validar o ID
     If idFrequencia = "" Then
@@ -36,9 +38,9 @@ idFrequencia = Trim(CStr(WsFrequencia.Range("H3").Value))
 
 'Verificar dados obrigatórios
 
-If WsFrequencia.Range("H4").Value = "" _
-        Or WsFrequencia.Range("H5").Value = "" _
-        Or WsFrequencia.Range("H6").Value = "" Then
+If WsFrequencia.Range("H13").Value = "" _
+        Or WsFrequencia.Range("H14").Value = "" _
+        Or WsFrequencia.Range("H15").Value = "" Then
 
         MsgBox "Preencha todos os campos obrigatórios.", vbExclamation
         Exit Sub
@@ -47,7 +49,7 @@ End If
 
 'Verificar se ID do Aluno existe
 
-idAluno = Trim(CStr(WsFrequencia.Range("H4").Value))
+idAluno = Trim(CStr(WsFrequencia.Range("H13").Value))
 
 Set alunoEncontrado = tabelaAlunos.ListColumns("ID_Aluno") _
         .DataBodyRange.Find( _
@@ -67,9 +69,9 @@ Set novaLinha = tabela.ListRows.Add
 With novaLinha.Range
 
         .Cells(1, 1).Value = idFrequencia
-        .Cells(1, 2).Value = WsFrequencia.Range("H4").Value
-        .Cells(1, 3).Value = WsFrequencia.Range("H5").Value
-        .Cells(1, 4).Value = WsFrequencia.Range("H6").Value
+        .Cells(1, 2).Value = WsFrequencia.Range("H13").Value
+        .Cells(1, 3).Value = WsFrequencia.Range("H14").Value
+        .Cells(1, 4).Value = WsFrequencia.Range("H15").Value
 
     End With
 
