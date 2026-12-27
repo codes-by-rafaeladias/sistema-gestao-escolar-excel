@@ -3,17 +3,19 @@ Sub RegistrarPagamento()
 
 Dim WsPagamentos As Worksheet
 Dim WsMensalidades As Worksheet
+Dim WsDadosPagamentos As Worksheet
 Dim tabelaPagamentos As ListObject
 Dim tabelaMensalidades As ListObject
 Dim novaLinha As ListRow
 Dim idPagamento As String
 
 Set WsPagamentos = ThisWorkbook.Worksheets("PAGAMENTOS")
-Set WsMensalidades = ThisWorkbook.Worksheets("MENSALIDADES")
+Set WsDadosPagamentos = ThisWorkbook.Worksheets("DADOS_PAGAMENTOS")
+Set WsMensalidades = ThisWorkbook.Worksheets("DADOS_MENSALIDADES")
 Set tabelaMensalidades = WsMensalidades.ListObjects("MENSALIDADES")
-Set tabelaPagamentos = WsPagamentos.ListObjects("PAGAMENTOS")
+Set tabelaPagamentos = WsDadosPagamentos.ListObjects("PAGAMENTOS")
 
-idPagamento = Trim(CStr(WsPagamentos.Range("I3").Value))
+idPagamento = Trim(CStr(WsPagamentos.Range("H12").Value))
 
 ' Validar o ID
     If idPagamento = "" Then
@@ -35,10 +37,10 @@ idPagamento = Trim(CStr(WsPagamentos.Range("I3").Value))
 
 'Verificar dados obrigatórios
 
-If WsPagamentos.Range("I4").Value = "" _
-        Or WsPagamentos.Range("I5").Value = "" _
-        Or WsPagamentos.Range("I6").Value = "" _
-        Or WsPagamentos.Range("I7").Value = "" Then
+If WsPagamentos.Range("H13").Value = "" _
+        Or WsPagamentos.Range("H14").Value = "" _
+        Or WsPagamentos.Range("H15").Value = "" _
+        Or WsPagamentos.Range("H16").Value = "" Then
 
         MsgBox "Preencha todos os campos obrigatórios.", vbExclamation
         Exit Sub
@@ -47,7 +49,7 @@ End If
 
 'Verificar se ID da Mensalidade existe
 
-idMensalidade = Trim(CStr(WsPagamentos.Range("I4").Value))
+idMensalidade = Trim(CStr(WsPagamentos.Range("H13").Value))
 
 Set mensalidadeEncontrada = tabelaMensalidades.ListColumns("ID_Mensalidade") _
         .DataBodyRange.Find( _
@@ -67,10 +69,10 @@ Set novaLinha = tabelaPagamentos.ListRows.Add
 With novaLinha.Range
 
         .Cells(1, 1).Value = idPagamento
-        .Cells(1, 2).Value = WsPagamentos.Range("I4").Value
-        .Cells(1, 3).Value = WsPagamentos.Range("I5").Value
-        .Cells(1, 4).Value = WsPagamentos.Range("I6").Value
-        .Cells(1, 5).Value = WsPagamentos.Range("I7").Value
+        .Cells(1, 2).Value = WsPagamentos.Range("H13").Value
+        .Cells(1, 3).Value = WsPagamentos.Range("H14").Value
+        .Cells(1, 4).Value = WsPagamentos.Range("H15").Value
+        .Cells(1, 5).Value = WsPagamentos.Range("H16").Value
 
     End With
 
